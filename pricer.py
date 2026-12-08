@@ -43,7 +43,7 @@ print("You keep on Depop at the reccomended price:  $" + str(round(depop_take_ho
 #round(  2) rounds to 2 decimal places, so $7.00 instead of $7.0
 # append adds to the end of a list 
 
-#  DEPOP US FEES AS OF 2026!!!
+#  DEPOP US FEES AS OF 2026!
 
 my_old_price = 10
 kept_then = depop_take_home(my_old_price, my_shipping)
