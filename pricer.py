@@ -45,13 +45,14 @@ print("You keep on Depop at the reccomended price: $" + str(round(depop_take_hom
 #round(  2) rounds to 2 decimal places, so $7.00 instead of $7.0
 # append adds to the end of a list 
 
-#  DEPOP US FEES AS OF 2026
+#  DEPOP US FEES AS OF 2026!
 
 my_old_price = 10
 kept_then = depop_take_home(my_old_price, my_shipping)
 kept_now=depop_take_home(reccomended_price, my_shipping)
 print("My $10 sale kept:  $" + str(round(kept_then, 2)))
-print("At the recomended price: $" + str(round(kept_now,  2)) + ", money left on the table: $" + str(round(kept_now - kept_then,  2)))
+print("At the reccomended price: $" + str(round(kept_now,  2)))
+print("Money left on the table $" + str(round(kept_now - kept_then,  2)))
 print("$10 sale, not boosted: $" + str(round(depop_take_home(10, 7), 2)))
 print("$10 sale, boosted: $" + str(round(depop_take_home(10, 7, True), 2)))
 
