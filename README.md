@@ -1,5 +1,6 @@
 # ThriftScout
-An AI-powered pricing assistant that helps resellers price clothing and see what they actually take home after fees and shipping.
+An AI-powered pricing assistant that helps resellers price clothing and see what they actually take home after fees and shipping. <br>
+**Try it live:** [thriftscout.streamlit.app](https://thriftscout.streamlit.app)
 
 ## The problem
 My first depop sale lost me about $52. I bought a Windsor homecoming dress for around $60, sold it for $10, and kept about $8 after fees and the shipping label. I did not know what similar dresses sold for, or how much fees and shipping would take. 
